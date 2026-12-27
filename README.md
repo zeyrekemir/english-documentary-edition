@@ -1,10 +1,10 @@
-# CODE 911 Documentary: englische Ausgabe von KOD 911
+# Englische Ausgabe der Dokumentationen: automatische Umstellung
 
-Python-Projekt, das die türkischen Dokumentationen von [KOD 911](https://github.com/zeyrekemir/kod-911) als eigenständige englische Fassung in 4K erzeugt.
+Python-Projekt, das meine [türkischen Dokumentationen](https://github.com/zeyrekemir/documentary-video-production) als eigenständige englische Fassung in 4K erzeugt.
 
-Eigenes Projekt von Mehmet Emir Zeyrek für den YouTube-Kanal [CODE 911 Documentary](https://www.youtube.com/@CODE911Documentary). Der Kanal ist im Aufbau, die ersten zwei Videos sind seit Dezember 2026 online. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
+Eigenes Projekt von Mehmet Emir Zeyrek für einen eigenen englischsprachigen YouTube-Kanal. Der Kanal ist im Aufbau, die ersten zwei Videos sind seit Dezember 2026 online. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
 
-![Titelbild von CODE 911](bilder/titel.jpg)
+![Hinweis für Zuschauer vor dem Video](bilder/hinweis.jpg)
 
 ## Ablauf
 
@@ -26,8 +26,6 @@ flowchart LR
 | Karte | 3D-Rekonstruktion |
 |---|---|
 | ![Karte mit Tatorten](bilder/karte.jpg) | ![Nachgestellte Verkehrskontrolle in 3D](bilder/3d-szene.jpg) |
-
-![Hinweis für Zuschauer vor dem Video](bilder/hinweis.jpg)
 
 ## Umgang mit den Inhalten
 
