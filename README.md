@@ -4,7 +4,7 @@ Python project that produces a standalone English version of my [Turkish documen
 
 Personal project by Mehmet Emir Zeyrek for his own English YouTube channel. The channel has just started, the first two videos have been online since December 2026. This repository presents the project; the source code is not public.
 
-![Viewer notice before the video](bilder/hinweis.jpg)
+![Viewer notice before the video](images/viewer-notice.jpg)
 
 ## How it works
 
@@ -22,10 +22,6 @@ flowchart LR
 - **Check before rendering:** remaining Turkish text is found before any computing time is spent.
 - **Subtitles:** taken from the original English recording, not translated back.
 - **Languages:** titles, descriptions and thumbnails in 22 languages, including right-to-left scripts.
-
-| Map | 3D reconstruction |
-|---|---|
-| ![Map with crime scenes](bilder/karte.jpg) | ![3D reconstruction of a traffic stop](bilder/3d-szene.jpg) |
 
 ## How the content is handled
 
