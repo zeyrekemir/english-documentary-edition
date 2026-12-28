@@ -1,40 +1,40 @@
-# Englische Ausgabe der Dokumentationen: automatische Umstellung
+# English edition of the documentaries: automatic conversion
 
-Python-Projekt, das meine [türkischen Dokumentationen](https://github.com/zeyrekemir/documentary-video-production) als eigenständige englische Fassung in 4K erzeugt.
+Python project that produces a standalone English version of my [Turkish documentaries](https://github.com/zeyrekemir/documentary-video-production) in 4K.
 
-Eigenes Projekt von Mehmet Emir Zeyrek für einen eigenen englischsprachigen YouTube-Kanal. Der Kanal ist im Aufbau, die ersten zwei Videos sind seit Dezember 2026 online. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
+Personal project by Mehmet Emir Zeyrek for his own English YouTube channel. The channel has just started, the first two videos have been online since December 2026. This repository presents the project; the source code is not public.
 
-![Hinweis für Zuschauer vor dem Video](bilder/hinweis.jpg)
+![Viewer notice before the video](bilder/hinweis.jpg)
 
-## Ablauf
+## How it works
 
 ```mermaid
 flowchart LR
-  K[Türkisches Projekt] --> U[Umstellung auf Englisch]
-  U --> P[Suche nach übrigem türkischem Text]
-  P --> R[Rendern in 4K]
-  S[Sprachausgabe EN, Aufnahme TR] --> R
+  K[Turkish project] --> U[Conversion to English]
+  U --> P[Search for remaining Turkish text]
+  P --> R[Rendering in 4K]
+  S[Speech output EN, recording TR] --> R
   R --> V[Video]
-  T[Textdateien je Sprache] --> B[Titel, Beschreibungen, Vorschaubilder]
+  T[Text files per language] --> B[Titles, descriptions, thumbnails]
 ```
 
-- **Umstellung:** Ein Programm kopiert das Projekt, übersetzt Oberfläche und Marke und listet alle Texte auf, die noch fehlen.
-- **Prüfung vor dem Rendern:** Bleibt türkischer Text übrig, fällt das auf, bevor Rechenzeit verbraucht wird.
-- **Untertitel:** Stammen aus der englischen Originalaufnahme und nicht aus einer Rückübersetzung.
-- **Sprachen:** Titel, Beschreibungen und Vorschaubilder in 22 Sprachen, auch von rechts nach links.
+- **Conversion:** a program copies the project, translates interface and branding and lists every text that is still missing.
+- **Check before rendering:** remaining Turkish text is found before any computing time is spent.
+- **Subtitles:** taken from the original English recording, not translated back.
+- **Languages:** titles, descriptions and thumbnails in 22 languages, including right-to-left scripts.
 
-| Karte | 3D-Rekonstruktion |
+| Map | 3D reconstruction |
 |---|---|
-| ![Karte mit Tatorten](bilder/karte.jpg) | ![Nachgestellte Verkehrskontrolle in 3D](bilder/3d-szene.jpg) |
+| ![Map with crime scenes](bilder/karte.jpg) | ![3D reconstruction of a traffic stop](bilder/3d-szene.jpg) |
 
-## Umgang mit den Inhalten
+## How the content is handled
 
-Grundlage sind Aufnahmen und Unterlagen, die Behörden veröffentlicht haben, ergänzt durch Presseberichte. Verletzungen und private Angaben werden unkenntlich gemacht, nachgestellte Szenen sind gekennzeichnet.
+The videos are based on footage and documents released by public authorities, supplemented by press reports. Injuries and private details are blurred, reconstructed scenes are labelled.
 
-## Technik
+## Technologies
 
-Python (Pillow, NumPy), FFmpeg, Blender, Whisper, Google Cloud Text-to-Speech, ElevenLabs. Luftbilder von USDA/USGS, Straßendaten von OpenStreetMap.
+Python (Pillow, NumPy), FFmpeg, Blender, Whisper, Google Cloud Text-to-Speech, ElevenLabs. Aerial images from USDA/USGS, road data from OpenStreetMap.
 
-## Entwicklung
+## Development
 
-Entwickelt mit Unterstützung von KI.
+Developed with AI assistance.
